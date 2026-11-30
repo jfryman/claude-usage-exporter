@@ -16,4 +16,11 @@
 - **New metric:** document it in `docs/metrics.md`, add it to the dashboard if users need it, and
   CHANGELOG it under Added.
 - **Dependabot:** merge green PRs; the setuptools floor stays at what Debian stable ships.
+- **lintian gate:** `scripts/build-deb.sh` greps lintian's output instead of using `--fail-on info`,
+  because that also trips on lintian's own python metadata screen for every Python package.
+- **Tags are protected:** a ruleset stops `v*` tags being deleted or updated, so a bad tag can only be
+  superseded by a new patch release.
+- **User-unit shadowing:** a unit file with the same name in `~/.config/systemd/user/` overrides the
+  packaged `/usr/lib/systemd/user/claude-usage-exporter.service`. Useful to stage a cutover; remove it
+  afterwards or upgrades of the packaged unit have no effect.
 - **Lode:** update it in the same PR as the change it describes.
