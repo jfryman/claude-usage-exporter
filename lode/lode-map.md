@@ -4,6 +4,7 @@
 - [terminology.md](terminology.md)
 - [practices.md](practices.md): how to test, change, release
 - [decisions.md](decisions.md): design decisions and why
+- [consumers.md](consumers.md): the contract for apt repos and other pullers (assets, signature)
 - [plans/](plans/README.md): roadmap and ideas
 - `tmp/`: session scratch (git-ignored)
 
