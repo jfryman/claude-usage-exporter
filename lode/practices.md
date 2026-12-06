@@ -24,3 +24,4 @@
   packaged `/usr/lib/systemd/user/claude-usage-exporter.service`. Useful to stage a cutover; remove it
   afterwards or upgrades of the packaged unit have no effect.
 - **Lode:** update it in the same PR as the change it describes.
+- Secret scan: `.github/workflows/gitleaks.yml` (port of infra/ci-templates `templates/gitleaks.yml`) fails a PR or push to main on new secrets, values redacted. False positives get a described `[[allowlists]]` entry in `.gitleaks.toml` (never a line number); a real secret gets removed and rotated.
