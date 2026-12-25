@@ -22,7 +22,7 @@ Homepage = "https://github.com/jfryman/claude-usage-exporter"
 
 [project.optional-dependencies]
 test = ["pytest>=9.2.0"]
-lint = ["ruff>=0.17.7"]
+lint = ["ruff>=0.17.8"]
 
 [project.scripts]
 claude-usage-exporter = "claude_usage_exporter.cli:main"
